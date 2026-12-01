@@ -1,0 +1,16 @@
+n_genomes,route,carrier_f1,poly_sites_found,poly_sites_true,note
+8,marker,0.0,0,18,focal gene not in the marker set
+8,presence,1.0,0,18,presence/absence only
+8,aligned,1.0,18,18,
+16,marker,0.0,0,0,focal gene not in the marker set
+16,presence,1.0,0,0,presence/absence only
+16,aligned,1.0,0,0,
+32,marker,0.0,0,9,focal gene not in the marker set
+32,presence,1.0,0,9,presence/absence only
+32,aligned,1.0,9,9,
+64,marker,0.0,0,10,focal gene not in the marker set
+64,presence,1.0,0,10,presence/absence only
+64,aligned,1.0,10,10,
+128,marker,0.0,0,18,focal gene not in the marker set
+128,presence,1.0,0,18,presence/absence only
+128,aligned,1.0,18,18,
